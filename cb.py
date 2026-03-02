@@ -17,11 +17,11 @@ logging.basicConfig(
 )
 logger = logging.getLogger(__name__)
 
-BOT_TOKEN = ""
+BOT_TOKEN = "8763706941:AAHcFPIIIPqzKKQmny9XyUENCtAPjK1bNKs"
 YML_FILE_PATH = ".github/workflows/main.yml"
 BINARY_FILE_NAME = "soul"
 BINARY_STORAGE_PATH = "stored_binary.bin"
-ADMIN_IDS = [1600832237, 7733336238]
+ADMIN_IDS = [863597536]
 
 # Conversation states
 WAITING_FOR_BINARY = 1
